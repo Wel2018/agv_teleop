@@ -1,0 +1,21 @@
+##################################
+# realman_teleop app config
+# author: wel2018
+# date: 2026-01-09
+##################################
+
+# agv IP
+AGV_IP: 192.168.11.1
+AGV_PORT: 1448
+
+# 热重载
+HOTRELOAD: 0
+
+# 详细日志
+VERBOSE: 1
+
+# debugpy 线程调试模式
+THREAD_DEBUG: 0
+
+# 性能测试
+BENCHMARK: 0
