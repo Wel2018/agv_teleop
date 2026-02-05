@@ -6,11 +6,10 @@ from .version import __update_timestamp__
 
 
 q_appcfg = qtbase.QAppConfig(
-    name = "AGV SLAMTEC Hermes PRO MAX Teleop",
-    name_en = "AGV SLAMTEC Hermes PRO MAX Teleop",
+    name = "AGV Teleop",
     date = __update_timestamp__,
     version = __version__,
-    fontsize = 14,
+    fontsize = 11,
     slot="agv_teleop",
     APPCFG_DICT=qtbase.get_appcfg(__file__),
 )
